@@ -10,7 +10,7 @@ New Features
 
 3. Store - A replacement of AppListener that could listen from non-singleton dispatcher, and re-dispatch the action message to another Store components sequentially. It could avoid the over-complicated `waitFor` mechanism.  
 
-4. Hydration
+4. Hydration - Serialize and deserialize a store to/from a QVariantMap object.
 
 New Components
 -------------
