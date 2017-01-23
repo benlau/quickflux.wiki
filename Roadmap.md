@@ -64,3 +64,18 @@ Store {
   }
 }
 ```
+
+Hydration Example
+-----------------
+
+Hydrate is responsible for taking a snapshot of store and restore back to any state. It may be used with ViewStack.pri (a stateful StackView) to simulate different condition of UI.
+
+```
+var snapshot = Hydrate.dehydrate(MainStore); // Convert the data field of MainStore into a JSON object
+...
+Hydrate.rehydrate(MainStore, snapshot1); // 
+...
+Hydrate.rehydrate(MainStore, snapshot2);
+
+```
+
