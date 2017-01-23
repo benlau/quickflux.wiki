@@ -4,9 +4,9 @@ v1.1
 New Features
 ------------
 
-1. Support Non-singleton dispatcher
+1. Support Non-singleton dispatcher [Done]
 
-2. Middleware - a mechanism to extend the functionality of dispatcher allowing for advanced asynchronous workflow and integration with visual component like FileDialog.
+2. Middleware - a mechanism to extend the functionality of dispatcher allowing for advanced asynchronous workflow and integration with visual component like FileDialog. [Done]
 
 3. Store - A replacement of AppListener that could listen from non-singleton dispatcher, and re-dispatch the action message to another Store components sequentially. It could avoid the over-complicated `waitFor` mechanism.  
 
