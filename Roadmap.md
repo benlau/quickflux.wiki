@@ -4,11 +4,11 @@ v1.1
 New Features
 ------------
 
-1. Non-singleton dispatcher is supported
+1. Support Non-singleton dispatcher
 
 2. Middleware - a mechanism to extend the functionality of dispatcher allowing for advanced asynchronous workflow and integration with visual component like FileDialog.
 
-3. Store - A replacement of AppListener that could listen from non-singleton dispatcher, and distribute the action message to its child. It could avoid the over-complicated `waitFor` mechanism.  
+3. Store - A replacement of AppListener that could listen from non-singleton dispatcher, and re-dispatch the action message to another Store components sequentially. It could avoid the over-complicated `waitFor` mechanism.  
 
 New Components
 -------------
@@ -16,6 +16,7 @@ New Components
 1. Middlewares
 
 2. Store
+
 
 3. Object
 
@@ -25,3 +26,39 @@ https://bugreports.qt.io/browse/QTBUG-58133
 
 Changes
 -------
+
+
+Store Examples
+--------------
+
+Multiple singleton Stores
+
+```
+Store {
+  id: bridge
+  stores: [
+    PhotoAlbumStore,
+    NavigationStore
+  ]  
+}
+```
+
+A single singleton Store
+
+```
+Store {
+  id: rootStore
+
+  property alias photoAlbum: photoAlbum
+
+  PhotoAlbumStore {
+    id: photoAlbum
+  }
+
+  property alias navigationStore: navigation
+
+  NavigationStore {
+    id: navigation
+  }
+}
+```
