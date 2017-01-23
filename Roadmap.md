@@ -10,6 +10,8 @@ New Features
 
 3. Store - A replacement of AppListener that could listen from non-singleton dispatcher, and re-dispatch the action message to another Store components sequentially. It could avoid the over-complicated `waitFor` mechanism.  
 
+4. Hydration
+
 New Components
 -------------
 
