@@ -65,6 +65,9 @@ Store {
 }
 ```
 
+What is new in QuickFlux 1.1?
+-----------------------------
+
 Hydration Example
 -----------------
 
