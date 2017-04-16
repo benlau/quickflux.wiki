@@ -4,9 +4,9 @@ v1.1
 New Features
 ------------
 
-1. Support Non-singleton dispatcher [Done]
+1. Support Non-singleton dispatcher.
 
-2. Middleware - a mechanism to extend the functionality of dispatcher allowing for advanced asynchronous workflow and integration with visual component like FileDialog. [Done]
+2. Middleware - a mechanism to extend the functionality of dispatcher allowing for advanced asynchronous workflow and integration with visual component like FileDialog.
 
 3. Store - A replacement of AppListener that could listen from non-singleton dispatcher, and re-dispatch the action message to another Store components sequentially. It could avoid the over-complicated `waitFor` mechanism.  
 
@@ -15,16 +15,21 @@ New Features
 New Components
 -------------
 
-1. Middlewares
+1. MiddlewareList & Middleware
 
 2. Store
 
+3. Hydrate
 
-3. Object
+See [Reference Document](http://benlau.github.io/quickflux/) for details
 
 Bug Fix
 -------
 https://bugreports.qt.io/browse/QTBUG-58133
+
+Other
+====
+
 
 Changes
 -------
